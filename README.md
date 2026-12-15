@@ -4,7 +4,12 @@
 
 <img src="docs/banner.svg" alt="母鸡大战公鸡 · 横幅" width="100%">
 
-# 母鸡大战公鸡
+# 🐔 母鸡大战公鸡 - 官方正版
+
+![Official](https://img.shields.io/badge/Official-CYRENE%20Studio-gold)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Phaser](https://img.shields.io/badge/Phaser-3.80.1-6699CC?style=for-the-badge)
+![TowerDefense](https://img.shields.io/badge/Genre-Tower%20Defense-ff9a9a?style=for-the-badge)
 
 **休闲塔防小游戏 —— 放置母鸡单位，收集玉米粒，抵御公鸡进攻，守护鸡窝基地。**
 
@@ -114,7 +119,15 @@
 
 <div align="center">
 
-**Designed & Directed by CYRENE** · © 2024 CYRENE Studio · All Rights Reserved.
+**Official Version · CYRENE Studio** · [仓库](https://github.com/Slildisn/iron-tomb-brawl) · [在线试玩](https://slildisn.github.io/iron-tomb-brawl/chicken/game.html)
+
+</div>
+
+---
+
+<div align="center">
+
+**© 2024 CYRENE Studio. Designed & Directed by CYRENE.**
 
 <sub>仓库名沿用 `iron-tomb-brawl`；内容只收录《母鸡大战公鸡》</sub>
 
